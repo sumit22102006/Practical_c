@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flexbox layout</title>
+    <style>
+        body{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .container{
+            width: 60vw;
+            height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid black;
+
+        }
+        .box{
+            width: 15vw;
+            height: 15vh;
+             border: 1px solid black;
+             text-align: center;
+             align-content: center;
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="container">
+       
+        <div class="box">Box</div>
+        <div class="box">Box</div>
+        <div class="box">Box</div>
+    </div>
+</body>
+</html>
